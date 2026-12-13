@@ -6,6 +6,7 @@
 
 ## Paper Review
 ### Artificial Intelligence
+τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment [[ICML 2026](https://arxiv.org/abs/2506.07982)]([🔗](https://github.com/UBDBD/learning_archive/blob/main/Paper%20Review/Artificial%20Intelligence/τ²-Bench_%20Evaluating%20Conversational%20Agents%20in%20a%20Dual-Control%20Environment.pdf))
 - OpenAgentSafety: A Comprehensive Framework For Evaluating Real-World AI Agent Safety [[ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0f6c06b8d6114bb37688c2dc19b4d74-Abstract-Conference.html)]([🔗](https://github.com/UBDBD/learning_archive/blob/main/Paper%20Review/Artificial%20Intelligence/OpenAgentSafety_A%20Comprehensive%20Framework%20For%20Evaluating%20Real-World%20AI%20Agent%20Safety.pdf))
 - Coverage-Constrained Human-AI Cooperation with Multiple Experts [[AAAI 2026](https://doi.org/10.1609/aaai.v40i21.38866)]([🔗](https://github.com/UBDBD/learning_archive/blob/main/Paper%20Review/Artificial%20Intelligence/Coverage-Constrained%20Human-AI%20Cooperation%20with%20Multiple%20Experts.pdf))
 - Probabilistic Learning to Defer: Handling Missing Expert Annotations and Controlling Workload Distribution [[ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/78df0f831fbe5854349dbdfccde7ee5d-Abstract-Conference.html)]([🔗](https://github.com/UBDBD/learning_archive/blob/main/Paper%20Review/Artificial%20Intelligence/Probabilistic%20Learning%20to%20Defer_Handling%20Missing%20Expert%20Annotations%20and%20Controlling%20Workload%20Distribution.pdf))
